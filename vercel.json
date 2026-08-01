@@ -1,0 +1,9 @@
+{
+  "name": "unitrade",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
